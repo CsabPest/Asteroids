@@ -48,7 +48,7 @@ class Player(CircleShape):
         if self.shoot_cooldown > 0:
             return
 
-        bullet = Shot(self.position[0], self.position[1])
+        bullet = Shot(self.position.x, self.position.y)
         unit_vector = pygame.Vector2(0, 1)
         rotated_vector = unit_vector.rotate(self.rotation)
         rotated_with_speed_vector = rotated_vector * PLAYER_SHOOT_SPEED
